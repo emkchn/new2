@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Jisoo Kim - Researcher Resume</title>
+
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-800" style="font-family: 'Inter', sans-serif;">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white shadow-sm z-50">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-blue-900">Dr. Jisoo Kim</h1>
+            <ul class="hidden md:flex gap-8 text-sm">
+                <li><a href="#about" class="nav-link hover:text-blue-900 transition">About</a></li>
+                <li><a href="#education" class="nav-link hover:text-blue-900 transition">Education</a></li>
+                <li><a href="#publications" class="nav-link hover:text-blue-900 transition">Publications</a></li>
+                <li><a href="#projects" class="nav-link hover:text-blue-900 transition">Projects</a></li>
+                <li><a href="#skills" class="nav-link hover:text-blue-900 transition">Skills</a></li>
+                <li><a href="#contact" class="nav-link hover:text-blue-900 transition">Contact</a></li>
+            </ul>
+            <button id="menu-toggle" class="md:hidden text-gray-600">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <ul id="mobile-menu" class="hidden md:hidden bg-gray-50 border-t px-6 py-4 text-sm space-y-3">
+            <li><a href="#about" class="block hover:text-blue-900">About</a></li>
+            <li><a href="#education" class="block hover:text-blue-900">Education</a></li>
+            <li><a href="#publications" class="block hover:text-blue-900">Publications</a></li>
+            <li><a href="#projects" class="block hover:text-blue-900">Projects</a></li>
+            <li><a href="#skills" class="block hover:text-blue-900">Skills</a></li>
+            <li><a href="#contact" class="block hover:text-blue-900">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="pt-28 pb-16 px-6 bg-gradient-to-b from-blue-50 to-white">
+        <div class="max-w-4xl mx-auto text-center fade-in">
+            <div class="mb-8">
+                <div class="w-32 h-32 mx-auto rounded-full bg-gradient-to-br from-blue-900 to-blue-700 flex items-center justify-center text-white text-5xl font-bold">
+                    JK
+                </div>
+            </div>
+            <h1 class="text-5xl font-bold text-blue-900 mb-2" style="font-family: 'Playfair Display', serif;">Dr. Jisoo Kim</h1>
+            <p class="text-xl text-gray-600 mb-1">Postdoctoral Researcher</p>
+            <p class="text-lg text-gray-500 mb-8">Department of Chemistry, Seoul National University</p>
+            <div class="flex gap-4 justify-center">
+                <a href="#contact" class="px-6 py-3 bg-blue-900 text-white rounded-lg hover:bg-blue-800 transition font-semibold">Get in Touch</a>
+                <a href="#publications" class="px-6 py-3 border-2 border-blue-900 text-blue-900 rounded-lg hover:bg-blue-50 transition font-semibold">View Publications</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-6 bg-white">
+        <div class="max-w-4xl mx-auto fade-in">
+            <h2 class="text-3xl font-bold text-blue-900 mb-8" style="font-family: 'Playfair Display', serif;">About Me</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        I am a postdoctoral researcher in computational chemistry with a passion for leveraging artificial intelligence to solve complex molecular problems. My research focuses on drug discovery, molecular property prediction, and the development of scalable computational pipelines.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        With a Ph.D. in Computational Chemistry from Seoul National University, I have accumulated extensive experience in molecular dynamics simulations, quantum chemistry, and machine learning applications in chemistry.
+                    </p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <h3 class="font-semibold text-blue-900 mb-4">Research Interests</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="badge">Computational Chemistry</span>
+                        <span class="badge">Machine Learning</span>
+                        <span class="badge">Drug Discovery</span>
+                        <span class="badge">Molecular Simulation</span>
+                        <span class="badge">AI & Chemistry</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-16 px-6 bg-gray-50">
+        <div class="max-w-4xl mx-auto fade-in">
+            <h2 class="text-3xl font-bold text-blue-900 mb-12" style="font-family: 'Playfair Display', serif;">Education</h2>
+            <div class="space-y-8 relative">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="ml-8 bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="font-bold text-blue-900 text-lg">Ph.D. in Computational Chemistry</h3>
+                        <p class="text-gray-600">Seoul National University (SNU) · 2019 - 2022</p>
+                        <p class="text-gray-700 mt-2">Dissertation: "Machine Learning Methods for Molecular Property Prediction and Drug Screening"</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="ml-8 bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="font-bold text-blue-900 text-lg">M.S. in Chemistry</h3>
+                        <p class="text-gray-600">Korea Advanced Institute of Science and Technology (KAIST) · 2015 - 2017</p>
+                        <p class="text-gray-700 mt-2">Thesis: "Molecular Dynamics Simulations of Protein-Ligand Interactions"</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="ml-8 bg-white p-6 rounded-lg shadow-sm">
+                        <h3 class="font-bold text-blue-900 text-lg">B.S. in Chemistry</h3>
+                        <p class="text-gray-600">KAIST · 2011 - 2015</p>
+                        <p class="text-gray-700 mt-2">GPA: 3.8/4.3 · Summa Cum Laude</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="py-16 px-6 bg-white">
+        <div class="max-w-4xl mx-auto fade-in">
+            <h2 class="text-3xl font-bold text-blue-900 mb-8" style="font-family: 'Playfair Display', serif;">Publications</h2>
+            <div class="space-y-6">
+                <div class="border-l-4 border-blue-900 pl-6 py-4">
+                    <p class="font-semibold text-gray-800 mb-1">Deep Learning Approaches for Molecular Property Prediction</p>
+                    <p class="text-gray-600 text-sm">Kim, J., Park, S., & Lee, H.</p>
+                    <p class="text-gray-600 text-sm"><em>Journal of Chemical Information and Modeling</em>, 2023 | DOI: 10.1021/acs.jcim.xxxxx</p>
+                </div>
+                <div class="border-l-4 border-blue-900 pl-6 py-4">
+                    <p class="font-semibold text-gray-800 mb-1">High-Throughput Virtual Screening Pipeline for Drug Discovery</p>
+                    <p class="text-gray-600 text-sm">Kim, J., Choi, M., & Park, J.</p>
+                    <p class="text-gray-600 text-sm"><em>Journal of Physical Chemistry B</em>, 2022 | DOI: 10.1021/acs.jpcb.xxxxx</p>
+                </div>
+                <div class="border-l-4 border-blue-900 pl-6 py-4">
+                    <p class="font-semibold text-gray-800 mb-1">Molecular Dynamics Simulation of Protein-Ligand Complexes</p>
+                    <p class="text-gray-600 text-sm">Kim, J., & Lee, K.</p>
+                    <p class="text-gray-600 text-sm"><em>ACS Omega</em>, 2021 | DOI: 10.1021/acsomega.xxxxx</p>
+                </div>
+                <div class="border-l-4 border-blue-900 pl-6 py-4">
+                    <p class="font-semibold text-gray-800 mb-1">Quantum Chemical Analysis of Reaction Mechanisms</p>
+                    <p class="text-gray-600 text-sm">Kim, J.</p>
+                    <p class="text-gray-600 text-sm"><em>Chemical Physics Letters</em>, 2020 | DOI: 10.1016/j.cplett.xxxxx</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 px-6 bg-gray-50">
+        <div class="max-w-4xl mx-auto fade-in">
+            <h2 class="text-3xl font-bold text-blue-900 mb-8" style="font-family: 'Playfair Display', serif;">Research Projects</h2>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition">
+                    <h3 class="font-bold text-blue-900 text-lg mb-2">AI-Based Drug Candidate Screening</h3>
+                    <p class="text-gray-600 text-sm mb-3">2023 - Present</p>
+                    <p class="text-gray-700">Developing machine learning models to predict drug efficacy and toxicity from molecular structures, reducing screening time by 60%.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition">
+                    <h3 class="font-bold text-blue-900 text-lg mb-2">High-Throughput Virtual Screening Pipeline</h3>
+                    <p class="text-gray-600 text-sm mb-3">2021 - 2022</p>
+                    <p class="text-gray-700">Created an automated computational pipeline for screening large compound libraries against protein targets, identifying 12 novel candidates.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition">
+                    <h3 class="font-bold text-blue-900 text-lg mb-2">Molecular Dynamics Database Development</h3>
+                    <p class="text-gray-600 text-sm mb-3">2020 - 2021</p>
+                    <p class="text-gray-700">Built and maintained a database of molecular simulation data for 500+ protein-ligand complexes, supporting collaborative research.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition">
+                    <h3 class="font-bold text-blue-900 text-lg mb-2">Quantum Chemistry Reaction Mechanism Study</h3>
+                    <p class="text-gray-600 text-sm mb-3">2019 - 2020</p>
+                    <p class="text-gray-700">Analyzed complex reaction pathways using density functional theory (DFT) calculations and molecular orbital analysis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 px-6 bg-white">
+        <div class="max-w-4xl mx-auto fade-in">
+            <h2 class="text-3xl font-bold text-blue-900 mb-8" style="font-family: 'Playfair Display', serif;">Skills</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="font-semibold text-blue-900 mb-4">Computational & Programming</h3>
+                    <div class="space-y-3">
+                        <div>
+                            <p class="text-sm font-semibold text-gray-700">Python</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-blue-900 h-2 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-sm font-semibold text-gray-700">Machine Learning (TensorFlow, PyTorch)</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-blue-900 h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-sm font-semibold text-gray-700">Molecular Dynamics (GROMACS, NAMD)</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-blue-900 h-2 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <p class="text-sm font-semibold text-gray-700">Quantum Chemistry (Gaussian, ORCA)</p>
+                            <div class="w-full bg-gray-200 rounded-full h-2">
+                                <div class="bg-blue-900 h-2 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-blue-900 mb-4">Tools & Technologies</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="badge">Git/GitHub</span>
+                        <span class="badge">Linux/Unix</span>
+                        <span class="badge">Docker</span>
+                        <span class="badge">High-Performance Computing</span>
+                        <span class="badge">SQL Databases</span>
+                        <span class="badge">Data Analysis</span>
+                        <span class="badge">Scientific Writing</span>
+                        <span class="badge">Presentations</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 px-6 bg-blue-900 text-white">
+        <div class="max-w-4xl mx-auto text-center fade-in">
+            <h2 class="text-3xl font-bold mb-8" style="font-family: 'Playfair Display', serif;">Get in Touch</h2>
+            <p class="text-blue-100 mb-8 text-lg">Feel free to reach out for collaboration, research opportunities, or just to say hello.</p>
+            <div class="flex gap-6 justify-center flex-wrap">
+                <a href="mailto:jisoo.kim@snu.ac.kr" class="flex items-center gap-2 bg-white bg-opacity-20 px-6 py-3 rounded-lg hover:bg-opacity-30 transition">
+                    <span>✉</span> jisoo.kim@snu.ac.kr
+                </a>
+                <a href="https://github.com" target="_blank" class="flex items-center gap-2 bg-white bg-opacity-20 px-6 py-3 rounded-lg hover:bg-opacity-30 transition">
+                    <span>🔗</span> GitHub
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="flex items-center gap-2 bg-white bg-opacity-20 px-6 py-3 rounded-lg hover:bg-opacity-30 transition">
+                    <span>💼</span> LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-blue-100 text-center py-6 text-sm">
+        <p>&copy; 2026 Dr. Jisoo Kim. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
